@@ -1,0 +1,36 @@
+{
+  "dataset": "b8d1f77ecf42e66fdab07499f1596d9f07978a5cbcb0f50401f8d79848a3274b",
+  "python": "3.14.2",
+  "platform": "Windows",
+  "hashes": {
+    "addresses.py": "b0310a2e5aeb65e6855286d6da9f02b8dd52852f300e62e91097d7e626be2ebc",
+    "app.py": "c14f97eeee4dcb13e7cc08af3651e636525f776731316a563e9cf01c6858466d",
+    "birthdates.py": "22ed518699f86af1911b8059ffa93bc3d91aeef151af8a644942857fc41791c3",
+    "documents.py": "0dc0e96766d307cb27dcbd547dbfb04d8bdf7c9c707692a46a2f66ac93a919bd",
+    "engine.py": "6485b0bc621450b4f13bfe206af537e35f5f09d37e5076ae529c75aaa83c64e9",
+    "experiment.py": "1d475ac99733d0e79a41baead9726a6c08be0c541470fe7fa735541b373e8f97",
+    "legacy.py": "6cedeece7295be0471064f593a34cbbc74286f9805989af72722bad99d5cb501",
+    "people.py": "7feeb8ac9416ce2d5fe646b0be2cb39641573aeb03b0f30de6d3586f0b47bd7b",
+    "previous/addresses.py": "ce74372c45197086897631b04e96e08e38ea0e8b5d266150a5e261481b59cfe2",
+    "previous/app.py": "411f67ca50c64fdb64cb5fbc3c9bbb80cf216577388d7de26edbe34b860ab96a",
+    "previous/birthdates.py": "c06cf7f6c637297a66dda1f4833a9496f88a456546e04232381a5a45043f5b01",
+    "previous/documents.py": "0dc0e96766d307cb27dcbd547dbfb04d8bdf7c9c707692a46a2f66ac93a919bd",
+    "previous/engine.py": "7078a4629d97571f5767133731c6930f7afe12e6299c6d29836c6685d0650fd0",
+    "previous/experiment.py": "ff56d42d9d039e3408575d702a2d63f5157237e14ab0842e9cf7d1bbc308dea4",
+    "previous/legacy.py": "6cedeece7295be0471064f593a34cbbc74286f9805989af72722bad99d5cb501",
+    "previous/people.py": "1260ce382571ddf4559433a3ec0169b4bbbaa581402e9668f8bfc5f16ca5a5e2",
+    "previous/review11.py": "1a7b2048cddb7feeae502d8745b32cc4c76eae680e17fab26faabf2414e724f7",
+    "previous/structured.py": "aa84fd35eac7ea2502a5f3ff249d99f5885953b0b847b80ed1dda4f034842bf6",
+    "previous/wordlayout.py": "1d28d444b6ccbe47b6c590a0acfc97f675fefa09f6bc9422fcf5d40775d348ea",
+    "review11.py": "847ab2be52552af654bdeb3ae72d0ad0634017fb9fb6457c0497ae87e334e91d",
+    "structured.py": "89c742c7c62ae23f52b3585ceadffd1176fdd7cff308db6d2f2d22ddab6abae3",
+    "wordlayout.py": "cfb695f269d397b2b54744bbd318feafdd72f4d029f5d605661cecf0a856b1f1"
+  },
+  "packages": {
+    "natasha": "1.6.0",
+    "numpy": "2.4.4",
+    "slovnet": "0.6.0",
+    "navec": "0.10.0",
+    "razdel": "0.5.0"
+  }
+}

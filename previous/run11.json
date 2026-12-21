@@ -1,0 +1,34 @@
+{
+  "dataset": "7591f270dd6784a71f84f9dffe622de6eeafc20821cd5eaff16c8eed6f50baea",
+  "python": "3.14.2",
+  "platform": "Windows",
+  "hashes": {
+    "addresses.py": "ce74372c45197086897631b04e96e08e38ea0e8b5d266150a5e261481b59cfe2",
+    "app.py": "411f67ca50c64fdb64cb5fbc3c9bbb80cf216577388d7de26edbe34b860ab96a",
+    "birthdates.py": "c06cf7f6c637297a66dda1f4833a9496f88a456546e04232381a5a45043f5b01",
+    "documents.py": "0dc0e96766d307cb27dcbd547dbfb04d8bdf7c9c707692a46a2f66ac93a919bd",
+    "engine.py": "7078a4629d97571f5767133731c6930f7afe12e6299c6d29836c6685d0650fd0",
+    "experiment.py": "ff56d42d9d039e3408575d702a2d63f5157237e14ab0842e9cf7d1bbc308dea4",
+    "legacy.py": "6cedeece7295be0471064f593a34cbbc74286f9805989af72722bad99d5cb501",
+    "people.py": "1260ce382571ddf4559433a3ec0169b4bbbaa581402e9668f8bfc5f16ca5a5e2",
+    "review11.py": "1a7b2048cddb7feeae502d8745b32cc4c76eae680e17fab26faabf2414e724f7",
+    "structured.py": "aa84fd35eac7ea2502a5f3ff249d99f5885953b0b847b80ed1dda4f034842bf6",
+    "v1/addresses.py": "486c10292a954f5c7ec5b872c5c59add5ecb4b204ccda953b00e833e375455ec",
+    "v1/app.py": "d62774cf341dec2a6c1eaf5dbe43b8379e11c55d294c575760e0ce886a6296ce",
+    "v1/compare_common.py": "ae4948840fffad8f99d941f80dcc1f1ecc74c6e0b9bbc01ad1e069cfcbfd7d14",
+    "v1/documents.py": "0dc0e96766d307cb27dcbd547dbfb04d8bdf7c9c707692a46a2f66ac93a919bd",
+    "v1/engine.py": "f5c74977e39cedd636d19e2cecde344a03aa65d875337a4d627b1371d33dcbea",
+    "v1/evaluate.py": "37d538ade8ec424d4ee31cc65af5dab9e78bde89f0c4481ddd89598e7965e36d",
+    "v1/legacy.py": "6cedeece7295be0471064f593a34cbbc74286f9805989af72722bad99d5cb501",
+    "v1/people.py": "d2f08f5b7768fbeb7644bb461097590c43cccef6b35f2446533a582e98fb0024",
+    "v1/structured.py": "fb3ff9dcdbf5515097131cf4e99561193ab3b6a941eb99f497c6f6b3f9c2dd55",
+    "wordlayout.py": "1d28d444b6ccbe47b6c590a0acfc97f675fefa09f6bc9422fcf5d40775d348ea"
+  },
+  "packages": {
+    "natasha": "1.6.0",
+    "numpy": "2.4.4",
+    "slovnet": "0.6.0",
+    "navec": "0.10.0",
+    "razdel": "0.5.0"
+  }
+}
